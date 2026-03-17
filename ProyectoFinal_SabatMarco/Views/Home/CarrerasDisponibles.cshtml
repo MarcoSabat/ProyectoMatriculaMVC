@@ -1,0 +1,10 @@
+﻿@model IEnumerable<Carrera>
+
+<h2>Carreras disponibles</h2>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>@item.Nombre</li>
+    }
+</ul>
